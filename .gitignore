@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+bot.log
+watchdog.log
+*.db
+.env
+.envy
